@@ -1,0 +1,5 @@
+name: animated_short_film
+title: 動畫短片製作 Animated Short Film
+description: 由零開始製作動畫短片：故事大綱、角色設定、關鍵畫面、逐場生成、旁白配樂同剪接成片，逐步驗收。
+category: Media
+include_in_prompt: true
